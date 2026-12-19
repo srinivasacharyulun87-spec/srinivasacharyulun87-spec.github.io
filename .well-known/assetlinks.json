@@ -1,0 +1,10 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.sravanamithra.panchangam",
+    "sha256_cert_fingerprints": [
+      "E9:30:9B:E2:8C:AB:25:C1:A9:2B:D6:51:66:1C:17:C3:E5:B5:FB:CE:F2:8C:A7:D6:BA:2C:31:33:17:97:91:6E"
+    ]
+  }
+}]
